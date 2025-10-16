@@ -67,8 +67,8 @@ Proyek ini diorganisir dengan struktur modular untuk memisahkan logika preproces
 
 **1. Clone Repositori**
 ```bash
-[git clone https://github.com/Hafizh220705/data-mining-project.git](https://github.com/Hafizh220705/student-wellbeing-project-data-mining.git)
-cd data-mining-project
+git clone https://github.com/Hafizh220705/student-wellbeing-project-data-mining.git
+cd student-wellbeing-project-data-mining
 ```
 **2. Buat dan Aktifkan Virtual Environment**
 ```bash
