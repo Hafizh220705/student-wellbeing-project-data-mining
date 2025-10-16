@@ -40,24 +40,25 @@ Sesuai dengan brief tugas, semua algoritma clustering utama (K-Means, DBSCAN) da
 ### Struktur Proyek
 Proyek ini diorganisir dengan struktur modular untuk memisahkan logika preprocessing, visualisasi, dan aplikasi utama.
 ```
-├── Visualisasi/
-│ ├── ClusterInsight.py # Analisis profil & rekomendasi
-│ ├── ClusterWisdom.py # Rencana aksi berbasis insight
-│ ├── DBSCAN_Visual.py # Implementasi manual DBSCAN & visualisasi
-│ ├── Hierarchical_Visual.py # Implementasi Hierarchical Clustering
-│ ├── KMeans_Visual.py # Implementasi manual K-Means & visualisasi
-│ └── Visualisasi.py # Controller UI halaman visualisasi
-│
-├── app.py # Entry point aplikasi Streamlit
-│
-├── DataCleaning.py # Modul pembersihan data
-├── DataDiscretization.py # Modul diskretisasi data
-├── DataIntegration.py # Modul integrasi data
-├── DataReduction.py # Modul reduksi dimensi (PCA/UMAP)
-├── DataTransformation.py # Modul transformasi data kuesioner
-│
-├── requirements.txt # Daftar library
-└── README.md # File dokumentasi ini
+├── .streamlit/
+│   └── config.toml
+├── Aplikasi/
+│   ├── Visualisasi/
+│   │   ├── ClusterInsight.py
+│   │   ├── ClusterWisdom.py
+│   │   ├── DBSCAN_Visual.py
+│   │   ├── Hierarchical_Visual.py
+│   │   ├── KMeans_Visual.py
+│   │   └── Visualisasi.py
+│   ├── app.py                 # Entry point aplikasi Streamlit
+│   ├── DataCleaning.py
+│   ├── DataDiscretization.py
+│   ├── DataIntegration.py
+│   ├── DataReduction.py
+│   └── DataTransformation.py
+├── requirements.txt
+├── runtime.txt
+└── README.md
 ```
 
 ---
@@ -66,7 +67,7 @@ Proyek ini diorganisir dengan struktur modular untuk memisahkan logika preproces
 
 **1. Clone Repositori**
 ```bash
-git clone https://github.com/Hafizh220705/data-mining-project.git
+[git clone https://github.com/Hafizh220705/data-mining-project.git](https://github.com/Hafizh220705/student-wellbeing-project-data-mining.git)
 cd data-mining-project
 ```
 **2. Buat dan Aktifkan Virtual Environment**
@@ -90,7 +91,7 @@ Unduh data hasil survei dari Google Sheets dalam format .xlsx dan siapkan untuk 
 
 **5. Jalankan Aplikasi**
 ```bash
-streamlit run app.py
+streamlit run Aplikasi/app.py
 ```
 Aplikasi akan terbuka otomatis di browser Anda.
 
